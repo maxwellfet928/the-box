@@ -14,7 +14,7 @@ inputs:
     description: 'The SSH private key to use for connecting to the production server. This should be stored as a secret in the repository.'
     required: true
   dotenv-private-key:
-    description: 'The private key to use for encrypting secrets in the .env file on the production server. This should be stored as a secret in the repository.'
+    description: 'The private key to use for decrypting secrets in the .env file on the production server. This should be stored as a secret in the repository.'
     required: true
   environment:
     description: 'The target environment for deployment (e.g., "production"). This will be used to determine which .env file to use and can also be used for environment-specific configurations.'
